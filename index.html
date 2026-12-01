@@ -1,6 +1,20 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:2em auto;padding:0 16px;color:#222;background:#fff}a{color:#0645ad}</style><title>a2t</title></head><body>
-<h1>a2t</h1><p><a href="/">Home</a> · <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Service</a></p>
-<p>a2t is a personal, self-hosted tool that lets its owner talk to their own AI coding agents through their own Telegram bots, on their own computers.</p>
-<p>It can save discussion records ("case files") into the owner's own Google Drive. It uses only the <code>drive.file</code> scope, so it can see and change only the files it created itself, never any other file in the Drive.</p>
-<p>a2t is not a public service: there are no user accounts, and it runs only on its owner's machines.</p>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:2em auto;padding:0 16px;color:#222;background:#fff}a{color:#0645ad}footer{margin-top:3em;font-size:14px;color:#555}</style><title>a2t</title><meta name="description" content="a2t: a personal tool that connects your own AI coding agents to your own Telegram bots, and keeps discussion records in your own Google Drive."></head><body>
+<nav><a href="/">a2t home</a> · <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Service</a></nav>
+<h1>a2t</h1>
+<p><strong>a2t</strong> (short for "Agent to Telegram") is a free, personal, self-hosted tool. This page is public; no login is needed to read it.</p>
+<h2>What a2t does</h2>
+<p>a2t lets one person control their own AI coding assistants (programs such as command-line coding agents running on their own computers) through their own Telegram bots. The person sends a message to their bot; a2t passes it to the assistant on their computer and sends the answer back. Only the owner's own Telegram account is allowed to use the bots.</p>
+<p>When the owner lets two of their assistants discuss a question, a2t keeps a written record of that discussion (a "case file") as plain text files.</p>
+<h2>Why a2t uses Google Drive</h2>
+<p>a2t uses the Google Drive API only to <strong>store those case files in the owner's own Google Drive</strong>, in a folder named <code>a2t</code>, so the owner's computers can share the records and the owner can read them later.</p>
+<ul>
+<li>Scope requested: <code>https://www.googleapis.com/auth/drive.file</code> only. a2t can see and change only files it created itself, never any other file in the Drive.</li>
+<li>a2t does not read, scan, or analyse any other Drive content.</li>
+<li>a2t does not create, edit or process images, and is not used to generate any image content.</li>
+<li>Nothing is shared publicly and nothing is sent to the developer.</li>
+</ul>
+<h2>Who can use it</h2>
+<p>a2t is run by its owner on their own computers, with their own Google account. There is no public sign-up, no user accounts and no server run by the developer.</p>
+<p>See the <a href="/privacy.html">Privacy Policy</a> for exactly what data is handled and how.</p>
+<footer>a2t · <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Service</a> · Contact: <a href="https://github.com/964612858j5/964612858j5.github.io/issues">GitHub issues</a></footer>
 </body></html>
